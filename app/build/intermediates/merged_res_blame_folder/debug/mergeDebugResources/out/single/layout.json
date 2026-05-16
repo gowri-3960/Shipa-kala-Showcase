@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/fragment_gallery.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_gallery.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/fragment_about.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/item_gallery_thumbnail.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_gallery_thumbnail.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/activity_fullscreen_image.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/activity_fullscreen_image.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/fragment_add_sculpture.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_add_sculpture.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/item_heritage_style.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_heritage_style.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/activity_splash.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/item_sculpture_card.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_sculpture_card.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/fragment_timeline.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_timeline.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/fragment_product_detail.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_product_detail.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/item_timeline_step.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_timeline_step.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-mergeDebugResources-53:/layout/fragment_heritage.xml",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_heritage.xml"
+    }
+]

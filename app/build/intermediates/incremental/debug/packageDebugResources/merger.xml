@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3" xmlns:ns1="http://schemas.android.com/tools"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res"><file name="bg_card" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\bg_card.xml" qualifiers="" type="drawable"/><file name="bg_chip" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\bg_chip.xml" qualifiers="" type="drawable"/><file name="bg_chip_dark" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\bg_chip_dark.xml" qualifiers="" type="drawable"/><file name="bg_circle_gold" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\bg_circle_gold.xml" qualifiers="" type="drawable"/><file name="bg_image_placeholder" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\bg_image_placeholder.xml" qualifiers="" type="drawable"/><file name="bg_overlay_gradient" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\bg_overlay_gradient.xml" qualifiers="" type="drawable"/><file name="divider_gold" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\divider_gold.xml" qualifiers="" type="drawable"/><file name="ic_add" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\ic_add.xml" qualifiers="" type="drawable"/><file name="ic_launcher_background" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\ic_launcher_background.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\drawable\ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="activity_fullscreen_image" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\activity_fullscreen_image.xml" qualifiers="" type="layout"/><file name="activity_main" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="activity_splash" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\activity_splash.xml" qualifiers="" type="layout"/><file name="fragment_about" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\fragment_about.xml" qualifiers="" type="layout"/><file name="fragment_add_sculpture" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\fragment_add_sculpture.xml" qualifiers="" type="layout"/><file name="fragment_gallery" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\fragment_gallery.xml" qualifiers="" type="layout"/><file name="fragment_heritage" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\fragment_heritage.xml" qualifiers="" type="layout"/><file name="fragment_product_detail" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\fragment_product_detail.xml" qualifiers="" type="layout"/><file name="fragment_timeline" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\fragment_timeline.xml" qualifiers="" type="layout"/><file name="item_gallery_thumbnail" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\item_gallery_thumbnail.xml" qualifiers="" type="layout"/><file name="item_heritage_style" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\item_heritage_style.xml" qualifiers="" type="layout"/><file name="item_sculpture_card" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\item_sculpture_card.xml" qualifiers="" type="layout"/><file name="item_timeline_step" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\layout\item_timeline_step.xml" qualifiers="" type="layout"/><file name="bottom_nav_menu" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\menu\bottom_nav_menu.xml" qualifiers="" type="menu"/><file name="ic_launcher" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="nav_graph" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\navigation\nav_graph.xml" qualifiers="" type="navigation"/><file path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\values\colors.xml" qualifiers=""><color name="ivory">#FAF7F2</color><color name="beige">#EFE6D5</color><color name="beige_dark">#D8CBB1</color><color name="ink">#1A1714</color><color name="ink_soft">#3A332C</color><color name="muted">#7A6F62</color><color name="line">#E5DDCB</color><color name="gold">#B6883D</color><color name="gold_light">#D9B26A</color><color name="gold_dark">#8E6826</color><color name="white">#FFFFFF</color><color name="black">#000000</color><color name="overlay_dark">#99000000</color><color name="whatsapp_green">#25D366</color></file><file path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\values\dimens.xml" qualifiers=""><dimen name="space_xs">4dp</dimen><dimen name="space_sm">8dp</dimen><dimen name="space_md">16dp</dimen><dimen name="space_lg">24dp</dimen><dimen name="space_xl">32dp</dimen><dimen name="card_radius">2dp</dimen><dimen name="hero_height">340dp</dimen><dimen name="thumbnail_size">68dp</dimen></file><file path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">Shilpa-Kala Showcase</string><string name="tagline">Stone, hand, and lineage</string><string name="nav_gallery">Gallery</string><string name="nav_heritage">Heritage</string><string name="nav_about">Studio</string><string name="title_gallery">Gallery</string><string name="title_heritage">Heritage</string><string name="title_about">The Studio</string><string name="title_detail">Sculpture</string><string name="title_timeline">Work in Progress</string><string name="by_artist">By %1$s · %2$s</string><string name="material_value">Material: %1$s</string><string name="height_value">Height: %1$d cm</string><string name="product_id">Product ID: %1$s</string><string name="enquire">Enquire on WhatsApp</string><string name="see_timeline">See work-in-progress</string><string name="ai_generate">Generate AI description</string><string name="ai_card_title">Generated by AI</string><string name="ai_titles_heading">Suggested titles</string><string name="zoom_hint">Tap the photo for fullscreen and pinch-to-zoom</string><string name="heritage_intro">
+        Four traditions, one continuous chisel-stroke from the medieval temples
+        of South India to the courtyards of Shivarapatna today.
+    </string><string name="about_studio_title">Shivarapatna Stone Studio</string><string name="about_body">
+        Shivarapatna is a small village in Karnataka where almost every household carves stone.
+        The Shilpis here trace their lineage to the Vijayanagara era and still work primarily
+        from a single block of granite using hand chisels. This app brings their work — and the
+        patient, generational labour behind it — to collectors anywhere in the world.
+    </string><string name="about_contact">Contact the studio</string><string name="add_eyebrow">Add Sculpture</string><string name="add_title">Create New Artwork</string><string name="add_subtitle">Fill the details below</string><string name="photo_hint">Upload a photo of the sculpture</string><string name="choose_photo">Choose Photo</string><string name="change_photo">Change Photo</string><string name="image_description">Sculpture image</string><string name="field_title">Title</string><string name="field_artist">Artist</string><string name="field_region">Region</string><string name="default_region">Select Region</string><string name="field_description">Description</string><string name="field_material">Material</string><string name="default_material">Select Material</string><string name="field_height">Height (cm)</string><string name="field_style">Style</string><string name="default_style">Select Style</string><string name="field_price">Price</string><string name="field_price_help">Enter price in INR</string><string name="cancel">Cancel</string><string name="save_artwork">Save Artwork</string><string name="artwork_saved">Artwork saved successfully</string><string name="close">Close</string><string name="error_generic">Could not load. Pull down to retry.</string></file><file path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.ShilpaKala" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/beige</item>
+        <item name="colorOnPrimaryContainer">@color/ink</item>
+
+        <item name="colorSecondary">@color/ink</item>
+        <item name="colorOnSecondary">@color/ivory</item>
+
+        <item name="android:colorBackground">@color/ivory</item>
+        <item name="colorSurface">@color/ivory</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOutline">@color/line</item>
+
+        <item name="android:statusBarColor">@color/ivory</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+        <item name="android:navigationBarColor">@color/ivory</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="o_mr1">true</item>
+
+        
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.ShilpaKala.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.ShilpaKala.HeadlineMedium</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.ShilpaKala.Title</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.ShilpaKala.Body</item>
+
+        
+        <item name="android:windowAnimationStyle">@style/Animation.ShilpaKala.Window</item>
+    </style><style name="Theme.ShilpaKala.Splash" parent="Theme.ShilpaKala">
+        <item name="android:windowBackground">@color/ivory</item>
+        <item name="android:statusBarColor">@color/ivory</item>
+    </style><style name="Theme.ShilpaKala.Fullscreen" parent="Theme.ShilpaKala">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="o_mr1">false</item>
+    </style><style name="TextAppearance.ShilpaKala.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0.0</item>
+    </style><style name="TextAppearance.ShilpaKala.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/ink</item>
+    </style><style name="TextAppearance.ShilpaKala.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style><style name="TextAppearance.ShilpaKala.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/ink_soft</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style><style name="Widget.ShilpaKala.Button.Filled" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/ink</item>
+        <item name="android:textColor">@color/ivory</item>
+        <item name="cornerRadius">2dp</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style><style name="Widget.ShilpaKala.Button.Gold" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/gold</item>
+        <item name="android:textColor">@color/ivory</item>
+        <item name="cornerRadius">2dp</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style><style name="Widget.ShilpaKala.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/ink</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="cornerRadius">2dp</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style><style name="Widget.ShilpaKala.TopAppBar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.ShilpaKala.TopBarTitle</item>
+        <item name="android:background">@color/ivory</item>
+    </style><style name="TextAppearance.ShilpaKala.TopBarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style><style name="Animation.ShilpaKala.Window" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+    </style></file><file name="backup_rules" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\xml\backup_rules.xml" qualifiers="" type="xml"/><file name="data_extraction_rules" path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\main\res\xml\data_extraction_rules.xml" qualifiers="" type="xml"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\gowri\AndroidStudioProjects\replit_app2\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>

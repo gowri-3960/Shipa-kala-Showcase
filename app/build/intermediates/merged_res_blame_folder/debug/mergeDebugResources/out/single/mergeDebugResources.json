@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_activity_splash.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_activity_main.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_item_heritage_style.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_heritage_style.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_fragment_timeline.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_timeline.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_fragment_add_sculpture.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_add_sculpture.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_fragment_heritage.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_heritage.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_item_gallery_thumbnail.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_gallery_thumbnail.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/xml_data_extraction_rules.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_bg_chip.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_bg_card.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_bg_circle_gold.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/bg_circle_gold.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_divider_gold.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/divider_gold.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_bg_chip_dark.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/bg_chip_dark.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_fragment_product_detail.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_product_detail.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/navigation_nav_graph.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_bg_image_placeholder.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/bg_image_placeholder.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_item_timeline_step.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_timeline_step.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_activity_fullscreen_image.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/activity_fullscreen_image.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_item_sculpture_card.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/item_sculpture_card.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_fragment_gallery.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_gallery.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/xml_backup_rules.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_ic_add.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/drawable_bg_overlay_gradient.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/drawable/bg_overlay_gradient.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-54:/layout_fragment_about.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-56:/layout/fragment_about.xml"
+    }
+]

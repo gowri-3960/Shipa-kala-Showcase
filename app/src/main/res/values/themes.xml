@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ShilpaKala" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary = antique gold (used sparingly for buttons / accents) -->
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/beige</item>
+        <item name="colorOnPrimaryContainer">@color/ink</item>
+
+        <item name="colorSecondary">@color/ink</item>
+        <item name="colorOnSecondary">@color/ivory</item>
+
+        <item name="android:colorBackground">@color/ivory</item>
+        <item name="colorSurface">@color/ivory</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOutline">@color/line</item>
+
+        <item name="android:statusBarColor">@color/ivory</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:navigationBarColor">@color/ivory</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+
+        <!-- Typography -->
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.ShilpaKala.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.ShilpaKala.HeadlineMedium</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.ShilpaKala.Title</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.ShilpaKala.Body</item>
+
+        <!-- Smooth window transitions -->
+        <item name="android:windowAnimationStyle">@style/Animation.ShilpaKala.Window</item>
+    </style>
+
+    <style name="Theme.ShilpaKala.Splash" parent="Theme.ShilpaKala">
+        <item name="android:windowBackground">@color/ivory</item>
+        <item name="android:statusBarColor">@color/ivory</item>
+    </style>
+
+    <style name="Theme.ShilpaKala.Fullscreen" parent="Theme.ShilpaKala">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+    </style>
+
+    <!-- Typography -->
+    <style name="TextAppearance.ShilpaKala.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0.0</item>
+    </style>
+    <style name="TextAppearance.ShilpaKala.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+    <style name="TextAppearance.ShilpaKala.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    <style name="TextAppearance.ShilpaKala.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/ink_soft</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="Widget.ShilpaKala.Button.Filled" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/ink</item>
+        <item name="android:textColor">@color/ivory</item>
+        <item name="cornerRadius">2dp</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Widget.ShilpaKala.Button.Gold" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/gold</item>
+        <item name="android:textColor">@color/ivory</item>
+        <item name="cornerRadius">2dp</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Widget.ShilpaKala.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/ink</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="cornerRadius">2dp</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- TopAppBar -->
+    <style name="Widget.ShilpaKala.TopAppBar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.ShilpaKala.TopBarTitle</item>
+        <item name="android:background">@color/ivory</item>
+    </style>
+    <style name="TextAppearance.ShilpaKala.TopBarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <!-- Window transitions: gentle crossfade -->
+    <style name="Animation.ShilpaKala.Window" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+    </style>
+</resources>

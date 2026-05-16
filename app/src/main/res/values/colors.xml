@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium gallery palette: ivory, beige, ink black, antique gold -->
+    <color name="ivory">#FAF7F2</color>
+    <color name="beige">#EFE6D5</color>
+    <color name="beige_dark">#D8CBB1</color>
+    <color name="ink">#1A1714</color>
+    <color name="ink_soft">#3A332C</color>
+    <color name="muted">#7A6F62</color>
+    <color name="line">#E5DDCB</color>
+    <color name="gold">#B6883D</color>
+    <color name="gold_light">#D9B26A</color>
+    <color name="gold_dark">#8E6826</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="overlay_dark">#99000000</color>
+    <color name="whatsapp_green">#25D366</color>
+</resources>

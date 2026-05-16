@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ivory"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- HERO IMAGE -->
+        <ImageView
+            android:id="@+id/heroImage"
+            android:layout_width="0dp"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_image_placeholder"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/heroImage"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Standing Devi Statue"/>
+
+        <!-- ARTIST -->
+        <TextView
+            android:id="@+id/artistText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/titleText"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="By Ashok Shilpi · Karnataka"/>
+
+        <!-- DESCRIPTION -->
+        <TextView
+            android:id="@+id/descriptionText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/artistText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Beautiful handcrafted sculpture"/>
+
+        <!-- PRICE -->
+        <TextView
+            android:id="@+id/priceText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/descriptionText"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="₹ 1,80,000"/>
+
+        <!-- STYLE -->
+        <TextView
+            android:id="@+id/styleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/priceText"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Hoysala"/>
+
+        <!-- MATERIAL -->
+        <TextView
+            android:id="@+id/materialText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/styleText"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Material: Black Granite"/>
+
+        <!-- HEIGHT -->
+        <TextView
+            android:id="@+id/heightText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/materialText"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Height: 78 cm"/>
+
+        <!-- PRODUCT ID -->
+        <TextView
+            android:id="@+id/idText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/heightText"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Product ID: SK-001"/>
+
+        <!-- THUMBNAILS -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/thumbnailRecycler"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/idText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- TIMELINE BUTTON -->
+        <Button
+            android:id="@+id/timelineButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="View Timeline"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/thumbnailRecycler"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- AI BUTTON -->
+        <Button
+            android:id="@+id/aiGenerateButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Generate AI Description"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/timelineButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- LOADING -->
+        <ProgressBar
+            android:id="@+id/aiProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@id/aiGenerateButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- AI RESULT -->
+        <LinearLayout
+            android:id="@+id/aiCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:padding="12dp"
+            app:layout_constraintTop_toBottomOf="@id/aiProgress"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/aiDescriptionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/aiTitlesText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- ENQUIRE BUTTON -->
+        <Button
+            android:id="@+id/enquireButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Enquire"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/aiCard"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

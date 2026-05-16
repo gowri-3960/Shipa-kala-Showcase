@@ -1,0 +1,426 @@
+[
+  {
+    "id": "SK-001",
+    "title": "Standing Devi in repose",
+    "description": "Carved from a single block of black granite, this Devi figure follows the proportions laid out in the Shilpa Shastra. The slight bend at the waist (tribhanga) is subtle — the kind of restraint that takes a lifetime of chiselling to achieve.",
+    "price": 180000,
+    "currency": "INR",
+    "style": "Hoysala",
+    "artist": "Ashok Shilpi",
+    "region": "Shivarapatna",
+    "material": "Black granite",
+    "heightCm": 78,
+    "imageUrl": "https://images.unsplash.com/photo-1582482950605-bdf6df0bd8b3?w=1200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200",
+      "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200"
+    ],
+    "timeline": [
+      {"stage": "The block", "description": "A 90 cm block of black granite is selected from the quarry, its grain checked by tapping with a small chisel.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Rough cut", "description": "The Shilpi marks the silhouette in chalk and removes the corners with broad chisel strokes.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 04"},
+      {"stage": "Forming the figure", "description": "The body, arms and folds of the garment begin to emerge. This is where rhythm is set.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 22"},
+      {"stage": "Detailing the face", "description": "The most patient stage. The eyes, brow line and lips are shaped over many short sittings.", "imageUrl": "https://images.unsplash.com/photo-1567608198346-0bb7b6c2d4c5?w=1200", "dayLabel": "Day 45"},
+      {"stage": "Final polish", "description": "Hand-rubbed with progressively finer grit until the stone takes on a soft, almost warm sheen.", "imageUrl": "https://images.unsplash.com/photo-1582482950605-bdf6df0bd8b3?w=1200", "dayLabel": "Day 60"}
+    ]
+  },
+  {
+    "id": "SK-002",
+    "title": "Nataraja, mid-step",
+    "description": "A bronze of Shiva caught in the cosmic dance. Cast using the lost-wax method by a fourth-generation sthapathi.",
+    "price": 245000,
+    "currency": "INR",
+    "style": "Chola",
+    "artist": "Ramanujan Sthapathi",
+    "region": "Swamimalai",
+    "material": "Panchaloha bronze",
+    "heightCm": 64,
+    "imageUrl": "https://images.unsplash.com/photo-1567608198346-0bb7b6c2d4c5?w=1200",
+    "gallery": ["https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200"],
+    "timeline": [
+      {"stage": "Wax model", "description": "The figure is first sculpted in beeswax over a clay core.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Investment", "description": "The wax is encased in fine clay and slowly heated until the wax runs out.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 14"},
+      {"stage": "Pour", "description": "Molten panchaloha alloy is poured into the cavity in a single, continuous stroke.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 18"},
+      {"stage": "Chasing", "description": "The clay shell is broken away and the surface is hand-finished.", "imageUrl": "https://images.unsplash.com/photo-1567608198346-0bb7b6c2d4c5?w=1200", "dayLabel": "Day 30"}
+    ]
+  },
+  {
+    "id": "SK-003",
+    "title": "Ganesha, seated",
+    "description": "A compact granite Ganesha with the trunk curled to the left. Suited to a home shrine or a study desk.",
+    "price": 42000,
+    "currency": "INR",
+    "style": "Vijayanagara",
+    "artist": "Mahesh Shilpi",
+    "region": "Shivarapatna",
+    "material": "Black granite",
+    "heightCm": 32,
+    "imageUrl": "https://images.unsplash.com/photo-1567241893611-1086ba89eb05?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "The block", "description": "A small 40 cm block of granite is picked for its even grain.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Rough cut", "description": "The seated silhouette is established.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 03"},
+      {"stage": "Detailing", "description": "Trunk, ears and ornaments are carved in.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 12"},
+      {"stage": "Polish", "description": "Final hand-polish with emery.", "imageUrl": "https://images.unsplash.com/photo-1567241893611-1086ba89eb05?w=1200", "dayLabel": "Day 18"}
+    ]
+  },
+  {
+    "id": "SK-004",
+    "title": "Hanuman in flight",
+    "description": "Captured mid-leap, mountain in hand. A study in tension and balance.",
+    "price": 96000,
+    "currency": "INR",
+    "style": "Hoysala",
+    "artist": "Veera Shilpi",
+    "region": "Shivarapatna",
+    "material": "Green chlorite",
+    "heightCm": 56,
+    "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "The block", "description": "Green chlorite is preferred for its softness — it lets fine details breathe.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Forming the figure", "description": "The flying posture is roughed out.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 14"},
+      {"stage": "Detailing", "description": "Mountain, mace and wind-blown drapery emerge.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 35"},
+      {"stage": "Polish", "description": "Selective polish — matte body, polished ornaments.", "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200", "dayLabel": "Day 50"}
+    ]
+  },
+  {
+    "id": "SK-005",
+    "title": "Saraswati with veena",
+    "description": "Seated on a lotus, holding the veena. The instrument's strings are carved as fine as a thread.",
+    "price": 152000,
+    "currency": "INR",
+    "style": "Pallava",
+    "artist": "Lakshmi Shilpi",
+    "region": "Mahabalipuram",
+    "material": "Pink sandstone",
+    "heightCm": 70,
+    "imageUrl": "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "The block", "description": "Pink sandstone, quarried near Mahabalipuram.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Forming", "description": "Seated posture and lotus base are established.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 18"},
+      {"stage": "Veena work", "description": "The hardest stage — strings carved without snapping the stone.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 40"},
+      {"stage": "Polish", "description": "A wax finish is applied to deepen the pink.", "imageUrl": "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200", "dayLabel": "Day 55"}
+    ]
+  },
+  {
+    "id": "SK-006",
+    "title": "Nandi at rest",
+    "description": "A reclining bull, head turned slightly to the left. Made for the entrance of a private temple.",
+    "price": 280000,
+    "currency": "INR",
+    "style": "Chola",
+    "artist": "Veera Shilpi",
+    "region": "Shivarapatna",
+    "material": "Black granite",
+    "heightCm": 92,
+    "imageUrl": "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "The block", "description": "A heavy 1.2 m block, hand-loaded onto the workshop trolley.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Roughing", "description": "Reclining silhouette established.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 12"},
+      {"stage": "Forming", "description": "Folds of skin under the neck and bell-collar are shaped.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 38"},
+      {"stage": "Polish", "description": "Body polished smooth, eyes and bell left matte.", "imageUrl": "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200", "dayLabel": "Day 70"}
+    ]
+  },
+  {
+    "id": "SK-007",
+    "title": "Buddha, calling the earth to witness",
+    "description": "A meditative Buddha in bhumisparsha mudra. Rendered in soft greenstone.",
+    "price": null,
+    "currency": "INR",
+    "style": "Pala",
+    "artist": "Tenzin Sherpa",
+    "region": "Bodh Gaya",
+    "material": "Greenstone",
+    "heightCm": 60,
+    "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "The block", "description": "Greenstone block from a Bihar quarry.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Forming", "description": "Lotus base and seated posture roughed out.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 16"},
+      {"stage": "Face", "description": "The downcast eyes — done over many short sessions.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 36"},
+      {"stage": "Polish", "description": "Polished only at the face and hands.", "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200", "dayLabel": "Day 50"}
+    ]
+  },
+  {
+    "id": "SK-008",
+    "title": "Krishna playing the flute",
+    "description": "Standing in tribhanga with a peacock feather in his hair. A studio favourite.",
+    "price": 110000,
+    "currency": "INR",
+    "style": "Hoysala",
+    "artist": "Mahesh Shilpi",
+    "region": "Shivarapatna",
+    "material": "Black granite",
+    "heightCm": 65,
+    "imageUrl": "https://images.unsplash.com/photo-1588416936097-41850ab3d86d?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Granite block, 80 cm.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Rough", "description": "Tribhanga curve set.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 10"},
+      {"stage": "Detail", "description": "Flute and peacock feather carved.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 30"},
+      {"stage": "Polish", "description": "Hand-polished with three grades of emery.", "imageUrl": "https://images.unsplash.com/photo-1588416936097-41850ab3d86d?w=1200", "dayLabel": "Day 48"}
+    ]
+  },
+  {
+    "id": "SK-009",
+    "title": "Lakshmi on the lotus",
+    "description": "Seated Lakshmi with two attendant elephants. A wedding commission, completed over four months.",
+    "price": 320000,
+    "currency": "INR",
+    "style": "Chola",
+    "artist": "Lakshmi Shilpi",
+    "region": "Thanjavur",
+    "material": "Black granite",
+    "heightCm": 84,
+    "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Massive 1 m block.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Roughing", "description": "Central figure and elephants roughed in.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 22"},
+      {"stage": "Detail", "description": "Lotus petals, elephants, ornamentation.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 60"},
+      {"stage": "Polish", "description": "Selective polish, gold leaf on the central crown.", "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200", "dayLabel": "Day 110"}
+    ]
+  },
+  {
+    "id": "SK-010",
+    "title": "Diya stand with peacocks",
+    "description": "Two peacocks holding an oil lamp between them. Functional, lit on festival days.",
+    "price": 28000,
+    "currency": "INR",
+    "style": "Vijayanagara",
+    "artist": "Sundaram",
+    "region": "Hampi",
+    "material": "Soapstone",
+    "heightCm": 38,
+    "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Soapstone, easy to carve, takes detail well.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Form", "description": "Two peacocks roughed out.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 04"},
+      {"stage": "Detail", "description": "Tail feathers and lamp bowl carved.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 12"},
+      {"stage": "Finish", "description": "Polished and waxed.", "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200", "dayLabel": "Day 18"}
+    ]
+  },
+  {
+    "id": "SK-011",
+    "title": "Yali pillar fragment",
+    "description": "A small pillar fragment in the Vijayanagara yali style — mythical lion-like guardian.",
+    "price": 64000,
+    "currency": "INR",
+    "style": "Vijayanagara",
+    "artist": "Mahesh Shilpi",
+    "region": "Hampi",
+    "material": "Granite",
+    "heightCm": 55,
+    "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Granite column section.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Form", "description": "Yali silhouette established.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 12"},
+      {"stage": "Detail", "description": "Mane, claws, rider.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 28"},
+      {"stage": "Finish", "description": "Tooled finish, no high polish.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 38"}
+    ]
+  },
+  {
+    "id": "SK-012",
+    "title": "Surya, the sun god",
+    "description": "Standing Surya in his chariot, two attendants at his sides.",
+    "price": 198000,
+    "currency": "INR",
+    "style": "Pala",
+    "artist": "Bishan Mukherjee",
+    "region": "Bengal",
+    "material": "Black basalt",
+    "heightCm": 76,
+    "imageUrl": "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Basalt — harder to work, holds detail forever.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Roughing", "description": "Three figures and chariot established.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 18"},
+      {"stage": "Detail", "description": "Sun crown, lotuses in the hands.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 50"},
+      {"stage": "Polish", "description": "Mirror polish on the crown only.", "imageUrl": "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200", "dayLabel": "Day 70"}
+    ]
+  },
+  {
+    "id": "SK-013",
+    "title": "Door panel with Garuda",
+    "description": "A teakwood door panel carved with Garuda holding twin serpents. Made for a Mysore bungalow.",
+    "price": 88000,
+    "currency": "INR",
+    "style": "Karnataka woodwork",
+    "artist": "Anand Achari",
+    "region": "Mysore",
+    "material": "Teakwood",
+    "heightCm": 180,
+    "imageUrl": "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Plank", "description": "A single 2 m teakwood plank, seasoned for two years.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Sketch", "description": "The Garuda is drawn directly onto the wood.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 03"},
+      {"stage": "Carving", "description": "Reduction in three depths — high relief, mid, background.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 25"},
+      {"stage": "Finish", "description": "Sealed with raw linseed oil.", "imageUrl": "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200", "dayLabel": "Day 40"}
+    ]
+  },
+  {
+    "id": "SK-014",
+    "title": "Apsara on the temple wall",
+    "description": "A celestial dancer mid-pose. Sandstone, hand-tooled.",
+    "price": 132000,
+    "currency": "INR",
+    "style": "Hoysala",
+    "artist": "Veera Shilpi",
+    "region": "Belur",
+    "material": "Soapstone",
+    "heightCm": 70,
+    "imageUrl": "https://images.unsplash.com/photo-1582482950605-bdf6df0bd8b3?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Soft soapstone — chosen for ornament work.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Form", "description": "The dancer's pose — extreme tribhanga.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 14"},
+      {"stage": "Ornament", "description": "Bracelets, anklets, hair ornaments — Hoysala signature.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 38"},
+      {"stage": "Polish", "description": "Selective wax polish.", "imageUrl": "https://images.unsplash.com/photo-1582482950605-bdf6df0bd8b3?w=1200", "dayLabel": "Day 55"}
+    ]
+  },
+  {
+    "id": "SK-015",
+    "title": "Garbha-griha lamp",
+    "description": "A multi-tier oil lamp with seven flames. Brass-finished.",
+    "price": 36000,
+    "currency": "INR",
+    "style": "Kerala",
+    "artist": "Krishnan Asari",
+    "region": "Mannar",
+    "material": "Brass",
+    "heightCm": 50,
+    "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Mould", "description": "Wax pattern of the lamp body.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Cast", "description": "Brass alloy poured.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 06"},
+      {"stage": "Chase", "description": "Floral details hand-chased.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 12"},
+      {"stage": "Polish", "description": "Buffed to a soft satin finish.", "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200", "dayLabel": "Day 18"}
+    ]
+  },
+  {
+    "id": "SK-016",
+    "title": "Bhairava, fierce form",
+    "description": "An intense Bhairava in dancing posture. Not for the timid.",
+    "price": 175000,
+    "currency": "INR",
+    "style": "Hoysala",
+    "artist": "Ashok Shilpi",
+    "region": "Shivarapatna",
+    "material": "Black granite",
+    "heightCm": 72,
+    "imageUrl": "https://images.unsplash.com/photo-1567608198346-0bb7b6c2d4c5?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Granite, 90 cm.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Form", "description": "The aggressive stance is roughed out.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 16"},
+      {"stage": "Detail", "description": "The face — by far the hardest face the artisan has done.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 42"},
+      {"stage": "Polish", "description": "Matte body, polished face.", "imageUrl": "https://images.unsplash.com/photo-1567608198346-0bb7b6c2d4c5?w=1200", "dayLabel": "Day 60"}
+    ]
+  },
+  {
+    "id": "SK-017",
+    "title": "Vishnu reclining on Sesha",
+    "description": "A long horizontal piece. Vishnu reclines on the cosmic serpent, lotus rising from his navel.",
+    "price": 410000,
+    "currency": "INR",
+    "style": "Pallava",
+    "artist": "Lakshmi Shilpi",
+    "region": "Kanchipuram",
+    "material": "Pink sandstone",
+    "heightCm": 110,
+    "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Long horizontal block of sandstone.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Roughing", "description": "Reclining figure, serpent coils.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 25"},
+      {"stage": "Detail", "description": "Lotus, conch, discus.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 70"},
+      {"stage": "Polish", "description": "Subtle wax finish, no shine.", "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200", "dayLabel": "Day 100"}
+    ]
+  },
+  {
+    "id": "SK-018",
+    "title": "Stone tortoise base",
+    "description": "A tortoise base used as a foundation stone. Often placed under household shrines.",
+    "price": 18000,
+    "currency": "INR",
+    "style": "Vijayanagara",
+    "artist": "Sundaram",
+    "region": "Hampi",
+    "material": "Granite",
+    "heightCm": 22,
+    "imageUrl": "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Squat granite block.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Form", "description": "Domed shell roughed.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 04"},
+      {"stage": "Detail", "description": "Shell pattern, head, feet.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 09"},
+      {"stage": "Finish", "description": "Tooled, no polish.", "imageUrl": "https://images.unsplash.com/photo-1599943029569-b1568f7ce4d2?w=1200", "dayLabel": "Day 12"}
+    ]
+  },
+  {
+    "id": "SK-019",
+    "title": "Devi mukha — face panel",
+    "description": "A large carved face panel suitable for a wall. Strong, frontal gaze.",
+    "price": 72000,
+    "currency": "INR",
+    "style": "Kerala",
+    "artist": "Krishnan Asari",
+    "region": "Trivandrum",
+    "material": "Rosewood",
+    "heightCm": 60,
+    "imageUrl": "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Plank", "description": "Single rosewood plank.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Sketch", "description": "Face proportions drawn directly.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 02"},
+      {"stage": "Carve", "description": "Eye sockets, brow, lip line.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 14"},
+      {"stage": "Finish", "description": "Linseed-oiled.", "imageUrl": "https://images.unsplash.com/photo-1612966769437-30b3b4f44e9e?w=1200", "dayLabel": "Day 22"}
+    ]
+  },
+  {
+    "id": "SK-020",
+    "title": "Linga and yoni base",
+    "description": "A black granite linga set into a yoni base with a precise water channel.",
+    "price": 88000,
+    "currency": "INR",
+    "style": "Chola",
+    "artist": "Ramanujan Sthapathi",
+    "region": "Thanjavur",
+    "material": "Black granite",
+    "heightCm": 42,
+    "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Two granite blocks, top and base.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Turn", "description": "Linga shaped on a hand lathe.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 06"},
+      {"stage": "Channel", "description": "The water channel is cut precisely so it drains cleanly.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 12"},
+      {"stage": "Polish", "description": "Mirror polish on the linga, matte on the base.", "imageUrl": "https://images.unsplash.com/photo-1545061829-d4d8c8ed3464?w=1200", "dayLabel": "Day 20"}
+    ]
+  },
+  {
+    "id": "SK-021",
+    "title": "Dancing Ganesha — small",
+    "description": "A small dancing Ganesha for a desk shrine. Twelve delicate ornaments carved across the body.",
+    "price": 22000,
+    "currency": "INR",
+    "style": "Hoysala",
+    "artist": "Ashok Shilpi",
+    "region": "Shivarapatna",
+    "material": "Soapstone",
+    "heightCm": 24,
+    "imageUrl": "https://images.unsplash.com/photo-1567241893611-1086ba89eb05?w=1200",
+    "gallery": [],
+    "timeline": [
+      {"stage": "Block", "description": "Small soapstone block.", "imageUrl": "https://images.unsplash.com/photo-1505857420524-c41cba1cc7e5?w=1200", "dayLabel": "Day 01"},
+      {"stage": "Form", "description": "Dancing pose, raised trunk.", "imageUrl": "https://images.unsplash.com/photo-1547700055-b61cacebece9?w=1200", "dayLabel": "Day 03"},
+      {"stage": "Ornament", "description": "Twelve ornaments — patient, fine work.", "imageUrl": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?w=1200", "dayLabel": "Day 10"},
+      {"stage": "Polish", "description": "Soft wax.", "imageUrl": "https://images.unsplash.com/photo-1567241893611-1086ba89eb05?w=1200", "dayLabel": "Day 16"}
+    ]
+  }
+]
